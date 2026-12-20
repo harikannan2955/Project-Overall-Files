@@ -1,0 +1,11 @@
+origin_city,destination_city,avg_delivery_cost
+Pune,Jaipur,1183.82
+Delhi,Jaipur,1175.41
+Mysuru,Madurai,1174.21
+Salem,Delhi,1169.57
+Salem,Kochi,1169.11
+Madurai,Mysuru,1163.87
+Madurai,Salem,1159.23
+Pune,Delhi,1157.32
+Vijayawada,Jaipur,1154.81
+Tiruchirappalli,Coimbatore,1149.34

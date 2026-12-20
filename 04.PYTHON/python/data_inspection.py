@@ -1,0 +1,75 @@
+from retrieve_data import customers, shipments, assignments, couriers, costs, feedback
+
+# 1. Customers Inspection
+print("\nCUSTOMERS")
+print("Shape:", customers.shape)
+print("\nColumns:")
+print(customers.columns)
+print("\nData Types:")
+print(customers.dtypes)
+print("\nFirst 5 Records:")
+print(customers.head())
+print("\nSummary Statistics:")
+print(customers.describe(include="all"))
+
+# 2. Shipments Inspection
+print("\nSHIPMENTS")
+print("Shape:", shipments.shape)
+print("\nColumns:")
+print(shipments.columns)
+print("\nData Types:")
+print(shipments.dtypes)
+print("\nFirst 5 Records:")
+print(shipments.head())
+print("\nSummary Statistics:")
+print(shipments.describe(include="all"))
+
+# 3. Assignments Inspection
+print("\nASSIGNMENTS")
+print("Shape:", assignments.shape)
+print("\nColumns:")
+print(assignments.columns)
+print("\nData Types:")
+print(assignments.dtypes)
+print("\nFirst 5 Records:")
+print(assignments.head())
+print("\nSummary Statistics:")
+print(assignments.describe(include="all"))
+
+# 4. Couriers Inspection
+print("\nCOURIERS")
+print("Shape:", couriers.shape)
+print("\nColumns:")
+print(couriers.columns)
+print("\nData Types:")
+print(couriers.dtypes)
+print("\nFirst 5 Records:")
+print(couriers.head())
+print("\nSummary Statistics:")
+print(couriers.describe(include="all"))
+
+# 5. Delivery Costs Inspection
+print("\nDELIVERY COSTS")
+print("Shape:", costs.shape)
+print("\nColumns:")
+print(costs.columns)
+print("\nData Types:")
+print(costs.dtypes)
+print("\nFirst 5 Records:")
+print(costs.head())
+print("\nSummary Statistics:")
+print(costs.describe(include="all"))
+
+# 6. Feedback Inspection
+print("\nFEEDBACK")
+print("Shape:", feedback.shape)
+print("\nColumns:")
+print(feedback.columns)
+print("\nData Types:")
+print(feedback.dtypes)
+print("\nFirst 5 Records:")
+print(feedback.head())
+print("\nSummary Statistics:")
+print(feedback.describe(include="all"))
+
+print("\nDATA INSPECTION COMPLETED")

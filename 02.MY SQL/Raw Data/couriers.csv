@@ -1,0 +1,51 @@
+﻿courier_id,courier_name,service_type
+CR001,BluePeak Couriers 01,Express
+CR002,SouthStar Express 02,Economy
+CR003,SouthStar Express 03,Standard
+CR004,SwiftLine Logistics 04,Express
+CR005,SouthStar Express 05,Same Day
+CR006,EagleShip Services 06,Economy
+CR007,QuickTrack Logistics 07,Express
+CR008,SwiftLine Logistics 08,Same Day
+CR009,EagleShip Services 09,Same Day
+CR010,PrimeRoute Delivery 10,Express
+CR011,SouthStar Express 11,Same Day
+CR012,SwiftLine Logistics 12,Same Day
+CR013,QuickTrack Logistics 13,Standard
+CR014,SouthStar Express 14,Same Day
+CR015,MetroCargo 15,Express
+CR016,EagleShip Services 16,Economy
+CR017,BluePeak Couriers 17,Standard
+CR018,QuickTrack Logistics 18,Express
+CR019,QuickTrack Logistics 19,Express
+CR020,UrbanMove Couriers 20,Express
+CR021,QuickTrack Logistics 21,Same Day
+CR022,UrbanMove Couriers 22,Same Day
+CR023,CargoConnect 23,Express
+CR024,MetroCargo 24,Express
+CR025,UrbanMove Couriers 25,Express
+CR026,BluePeak Couriers 26,Same Day
+CR027,SouthStar Express 27,Express
+CR028,QuickTrack Logistics 28,Express
+CR029,UrbanMove Couriers 29,Express
+CR030,EagleShip Services 30,Standard
+CR031,SouthStar Express 31,Standard
+CR032,BluePeak Couriers 32,Same Day
+CR033,BluePeak Couriers 33,Standard
+CR034,EagleShip Services 34,Economy
+CR035,QuickTrack Logistics 35,Same Day
+CR036,CargoConnect 36,Same Day
+CR037,BluePeak Couriers 37,Express
+CR038,RoadRunner Express 38,Express
+CR039,BluePeak Couriers 39,Standard
+CR040,UrbanMove Couriers 40,Same Day
+CR041,UrbanMove Couriers 41,Express
+CR042,UrbanMove Couriers 42,Express
+CR043,MetroCargo 43,Standard
+CR044,EagleShip Services 44,Standard
+CR045,CargoConnect 45,Express
+CR046,SouthStar Express 46,Economy
+CR047,EagleShip Services 47,Express
+CR048,QuickTrack Logistics 48,Economy
+CR049,CargoConnect 49,Express
+CR050,BluePeak Couriers 50,Express
