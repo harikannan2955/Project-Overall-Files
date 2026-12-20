@@ -5279,8 +5279,8 @@
             <max>5</max>
           </filter>
           <shelf-sorts>
-            <shelf-sort-v2 dimension-to-sort='[federated.1kg8lc60ss83f21fttm071kvaoul].[none:destination_city:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1kg8lc60ss83f21fttm071kvaoul].[avg:total_cost:qk]' shelf='rows' />
             <shelf-sort-v2 dimension-to-sort='[federated.1kg8lc60ss83f21fttm071kvaoul].[none:origin_city:nk]' direction='DESC' measure-to-sort-by='[federated.1kg8lc60ss83f21fttm071kvaoul].[avg:total_cost:qk]' shelf='rows' />
+            <shelf-sort-v2 dimension-to-sort='[federated.1kg8lc60ss83f21fttm071kvaoul].[none:destination_city:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1kg8lc60ss83f21fttm071kvaoul].[avg:total_cost:qk]' shelf='rows' />
           </shelf-sorts>
           <slices>
             <column>[federated.1kg8lc60ss83f21fttm071kvaoul].[usr:Calculation_1244382881337350:qk:1]</column>
@@ -8923,8 +8923,8 @@
       <zones>
         <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
           <zone h='98120' id='22' param='horz' type-v2='layout-flow' w='99034' x='483' y='940'>
-            <zone h='98120' id='5' param='vert' type-v2='layout-flow' w='89372' x='483' y='940'>
-              <zone fixed-size='85' h='10928' id='7' is-fixed='true' type-v2='title' w='89372' x='483' y='940'>
+            <zone h='98120' id='5' param='vert' type-v2='layout-flow' w='89378' x='483' y='940'>
+              <zone fixed-size='85' h='10928' id='7' is-fixed='true' type-v2='title' w='89378' x='483' y='940'>
                 <zone-style>
                   <format attr='border-color' value='#444444' />
                   <format attr='border-style' value='solid' />
@@ -8934,8 +8934,8 @@
                   <format attr='background-color' value='#555555' />
                 </zone-style>
               </zone>
-              <zone h='87192' id='6' type-v2='layout-basic' w='89372' x='483' y='11868'>
-                <zone forceUpdate='true' h='6496' id='8' type-v2='text' w='89372' x='483' y='11868'>
+              <zone h='87192' id='6' type-v2='layout-basic' w='89378' x='483' y='11868'>
+                <zone forceUpdate='true' h='6496' id='8' type-v2='text' w='89378' x='483' y='11868'>
                   <formatted-text>
                     <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Times New Roman' fontsize='18'>&quot;Identifying destinations with the highest delivery delays and analyzing cost variations across routes&quot; </run>
                   </formatted-text>
@@ -8946,7 +8946,7 @@
                     <format attr='margin' value='4' />
                   </zone-style>
                 </zone>
-                <zone h='19289' id='17' name='KPI 1 - Total Destinations' w='30181' x='483' y='18364'>
+                <zone h='19289' id='17' name='KPI 1 - Total Destinations' w='30183' x='483' y='18364'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
                     <format attr='border-style' value='solid' />
@@ -8956,7 +8956,7 @@
                     <format attr='background-color' value='#b4b4b4' />
                   </zone-style>
                 </zone>
-                <zone h='19289' id='18' name='KPI 2 - Average Delivery Cost' w='29623' x='30664' y='18364'>
+                <zone h='19289' id='18' name='KPI 2 - Average Delivery Cost' w='29625' x='30666' y='18364'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
                     <format attr='border-style' value='solid' />
@@ -8966,7 +8966,7 @@
                     <format attr='background-color' value='#b4b4b4' />
                   </zone-style>
                 </zone>
-                <zone h='61407' id='19' name='Chart 1 - Late Deliveries by Destination' w='30181' x='483' y='37653'>
+                <zone h='61407' id='19' name='Chart 1 - Late Deliveries by Destination' w='30183' x='483' y='37653'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
                     <format attr='border-style' value='solid' />
@@ -8976,7 +8976,7 @@
                     <format attr='background-color' value='#b4b4b4' />
                   </zone-style>
                 </zone>
-                <zone h='61407' id='20' name='Chart 2 - Average Delivery Cost by Destination' w='29623' x='30664' y='37653'>
+                <zone h='61407' id='20' name='Chart 2 - Average Delivery Cost by Destination' w='29625' x='30666' y='37653'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
                     <format attr='border-style' value='solid' />
@@ -8986,7 +8986,7 @@
                     <format attr='background-color' value='#b4b4b4' />
                   </zone-style>
                 </zone>
-                <zone h='29543' id='24' name='Chart 3 - Cost Component Contribution' w='29568' x='60287' y='37653'>
+                <zone h='29543' id='24' name='Chart 3 - Cost Component Contribution' w='29570' x='60291' y='37653'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
                     <format attr='border-style' value='solid' />
@@ -8996,7 +8996,7 @@
                     <format attr='background-color' value='#b4b4b4' />
                   </zone-style>
                 </zone>
-                <zone h='31864' id='30' name='Chart 4 - Top 5 Costliest Routes' w='29568' x='60287' y='67196'>
+                <zone h='31864' id='30' name='Chart 4 - Top 5 Costliest Routes' w='29570' x='60291' y='67196'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
                     <format attr='border-style' value='solid' />
@@ -9006,7 +9006,7 @@
                     <format attr='background-color' value='#b4b4b4' />
                   </zone-style>
                 </zone>
-                <zone h='19289' id='40' name='KPI 3 - Highest Delay Destination' w='29568' x='60287' y='18364'>
+                <zone h='19289' id='40' name='KPI 3 - Highest Delay Destination' w='29570' x='60291' y='18364'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
                     <format attr='border-style' value='solid' />
@@ -9018,11 +9018,11 @@
                 </zone>
               </zone>
             </zone>
-            <zone fixed-size='160' h='98120' id='28' is-fixed='true' type-v2='layout-basic' w='9662' x='89855' y='940'>
-              <zone h='98120' id='35' is-fixed='true' type-v2='layout-basic' w='9662' x='89855' y='940'>
-                <zone h='78800' id='38' is-fixed='true' type-v2='layout-basic' w='9662' x='89855' y='940'>
-                  <zone h='36284' id='29' param='vert' type-v2='layout-flow' w='9662' x='89855' y='940'>
-                    <zone fixed-size='542' h='36284' id='27' is-fixed='true' mode='radiolist' name='Chart 2 - Average Delivery Cost by Destination' param='[federated.1kg8lc60ss83f21fttm071kvaoul].[none:destination_city:nk]' type-v2='filter' values='database' w='9662' x='89855' y='940'>
+            <zone fixed-size='160' h='98120' id='28' is-fixed='true' type-v2='layout-basic' w='9656' x='89861' y='940'>
+              <zone h='98120' id='35' is-fixed='true' type-v2='layout-basic' w='9656' x='89861' y='940'>
+                <zone h='78800' id='38' is-fixed='true' type-v2='layout-basic' w='9656' x='89861' y='940'>
+                  <zone h='36284' id='29' param='vert' type-v2='layout-flow' w='9656' x='89861' y='940'>
+                    <zone fixed-size='542' h='36284' id='27' is-fixed='true' mode='radiolist' name='Chart 2 - Average Delivery Cost by Destination' param='[federated.1kg8lc60ss83f21fttm071kvaoul].[none:destination_city:nk]' type-v2='filter' values='database' w='9656' x='89861' y='940'>
                       <zone-style>
                         <format attr='border-color' value='#444444' />
                         <format attr='border-style' value='none' />
@@ -9031,8 +9031,8 @@
                       </zone-style>
                     </zone>
                   </zone>
-                  <zone h='42516' id='39' param='vert' type-v2='layout-flow' w='9662' x='89855' y='37224'>
-                    <zone fixed-size='365' h='42516' id='37' is-fixed='true' mode='radiolist' name='Chart 1 - Late Deliveries by Destination' param='[federated.1kg8lc60ss83f21fttm071kvaoul].[mn:pickup_date:ok]' type-v2='filter' values='database' w='9662' x='89855' y='37224'>
+                  <zone h='42516' id='39' param='vert' type-v2='layout-flow' w='9656' x='89861' y='37224'>
+                    <zone fixed-size='365' h='42516' id='37' is-fixed='true' mode='radiolist' name='Chart 1 - Late Deliveries by Destination' param='[federated.1kg8lc60ss83f21fttm071kvaoul].[mn:pickup_date:ok]' type-v2='filter' values='database' w='9656' x='89861' y='37224'>
                       <zone-style>
                         <format attr='border-color' value='#444444' />
                         <format attr='border-style' value='none' />
@@ -9042,8 +9042,8 @@
                     </zone>
                   </zone>
                 </zone>
-                <zone h='19320' id='36' param='vert' type-v2='layout-flow' w='9662' x='89855' y='79740'>
-                  <zone fixed-size='195' h='19320' id='26' is-fixed='true' name='Chart 3 - Cost Component Contribution' param='[federated.1kg8lc60ss83f21fttm071kvaoul].[:Measure Names]' type-v2='highlighter' w='9662' x='89855' y='79740'>
+                <zone h='19320' id='36' param='vert' type-v2='layout-flow' w='9656' x='89861' y='79740'>
+                  <zone fixed-size='195' h='19320' id='26' is-fixed='true' name='Chart 3 - Cost Component Contribution' param='[federated.1kg8lc60ss83f21fttm071kvaoul].[:Measure Names]' type-v2='highlighter' w='9656' x='89861' y='79740'>
                     <zone-style>
                       <format attr='border-color' value='#444444' />
                       <format attr='border-style' value='none' />
@@ -10974,7 +10974,7 @@
       <active id='-1' />
       <simple-id uuid='{CE5620BB-F3B8-430A-BF18-4CE76FC342B7}' />
     </window>
-    <window class='dashboard' name='04 – Destination &amp; Cost Analysis'>
+    <window class='dashboard' maximized='true' name='04 – Destination &amp; Cost Analysis'>
       <viewpoints>
         <viewpoint name='Chart 1 - Late Deliveries by Destination'>
           <zoom type='entire-view' />
@@ -11045,7 +11045,7 @@
       <active id='4' />
       <simple-id uuid='{2F85341F-4A48-49A8-A841-DA01DD942326}' />
     </window>
-    <window class='dashboard' maximized='true' name='SwiftShip Logistics – Interactive Story'>
+    <window class='dashboard' name='SwiftShip Logistics – Interactive Story'>
       <viewpoints />
       <active id='-1' />
       <simple-id uuid='{C741C6B8-1DF4-40C9-A3D1-CB7D4DD323DD}' />
