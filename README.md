@@ -1,12 +1,12 @@
-# SwiftShip Logistics – End-to-End Data Analytics Project
+📊# SwiftShip Logistics – End-to-End Data Analytics Project
 
-## 1. Project Overview
+##📌 1. Project Overview
 
 SwiftShip Logistics is an end-to-end data analytics project focused on delivery performance, courier efficiency, shipping costs, destination trends, and customer feedback.
 
 The objective is to identify delivery delays, understand operational inefficiencies, evaluate courier performance, and provide data-driven recommendations.
 
-## 2. Project Folder Structure
+## 📂 2. Project Folder Structure
 
 ```text
 SwiftShip_Logistics_Analytics/
@@ -41,7 +41,7 @@ SwiftShip_Logistics_Analytics/
 
 *Check the Python script names, Excel filename and Tableau workbook filename against your local project folder before committing. The folder names above describe the project organization; they are not a verified inventory of every local file.*
 
-## 3. Business Objectives
+## 📈 3. Business Objectives
 
 - Analyze overall shipment and delivery performance.
 - Identify late delivery trends and delivery issues.
@@ -102,7 +102,7 @@ SwiftShip_Logistics_Analytics/
 ### Phase 5 – Tableau: Data Visualization
 Created six interactive dashboards to communicate business insights.
 
-## 7. Key Business Findings
+## 📊7. Key Business Findings
 
 | Metric | Final Result |
 |---|---:|
